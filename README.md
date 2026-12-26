@@ -16,4 +16,4 @@ documentos na parte comum. Em conflito, prevalece a página específica
 daquele serviço.
 
 Central Macatuba é um projeto independente, sem vínculo com a Prefeitura
-Municipal de Macatuba. Contato: suporte@centralmacatuba.qzz.io
+Municipal de Macatuba. Contato: privacidade@centralmacatuba.qzz.io
