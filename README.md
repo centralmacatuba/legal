@@ -17,3 +17,5 @@ daquele serviço.
 
 Central Macatuba é um projeto independente, sem vínculo com a Prefeitura
 Municipal de Macatuba. Contato: privacidade@centralmacatuba.qzz.io
+
+Licença: todos os direitos reservados — ver LICENSE. Repositório público apenas para transparência e registro de versões.
