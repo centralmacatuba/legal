@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Mineração de Textos e Dados (TDM) global — Central Macatuba</title>
+<meta name="description" content="Política global de mineração de textos e dados (TDM) da Central Macatuba: reserva de direitos, Content-Signal, canais automatizados oferecidos e pedidos de autorização.">
+<meta name="theme-color" content="#FF0000">
+<style>
+:root{--vermelho:#FF0000;--preto:#111;--cinza:#555;--fundo:#fff;--borda:#e5e5e5}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--preto);background:var(--fundo);line-height:1.65}
+header{border-bottom:3px solid var(--vermelho);padding:1rem}
+header .marca{font-weight:800;letter-spacing:.02em}
+header .marca span{color:var(--vermelho)}
+nav{margin-top:.5rem;display:flex;flex-wrap:wrap;gap:.9rem;font-size:.95rem}
+nav a{color:var(--preto);text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover{border-bottom-color:var(--vermelho)}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+h1{font-size:1.7rem;line-height:1.25;margin:.2rem 0 .4rem}
+h2{font-size:1.15rem;margin:1.8rem 0 .5rem}
+.meta{color:var(--cinza);font-size:.92rem;margin-bottom:1.5rem}
+.aviso{border-left:4px solid var(--vermelho);background:#fff5f5;padding:.8rem 1rem;margin:1.2rem 0}
+a{color:#b30000}
+footer{border-top:1px solid var(--borda);padding:1.2rem 1rem;color:var(--cinza);font-size:.9rem;max-width:46rem;margin:0 auto}
+ul{padding-left:1.3rem}
+@media (prefers-color-scheme:dark){:root{--preto:#eee;--cinza:#aaa;--fundo:#111;--borda:#333}.aviso{background:#2a1212}a{color:#ff6666}}
+</style>
+</head>
+<body>
+<header><div class="marca">Central <span>Macatuba</span> — Legal</div>
+<nav><a href="/">Início</a><a href="/politica-de-privacidade">Política de privacidade</a><a href="/termos-de-uso">Termos de uso</a><a href="/aviso-legal">Aviso legal</a><a href="/politica-do-tdm">Política do TDM</a><a href="/historico">Histórico</a></nav></header>
+<main>
+<h1>Política de Mineração de Textos e Dados (TDM)</h1>
+<p class="meta">Versão 1.0 · Vigente desde 30 de dezembro de 2026 · Documento global da Central Macatuba</p>
+
+<p>Esta é a política <strong>global</strong> de mineração de textos e dados (Text and Data Mining — TDM) da Central Macatuba, projeto independente desenvolvido e mantido pelo Desenvolvedor EE (DevEE), sem vínculo com a Prefeitura Municipal de Macatuba. Ela vale para os serviços do projeto — site principal, CM ID, HOST, bots, documentação e demais módulos — nos domínios que os servem.</p>
+<div class="aviso">Cada serviço pode manter página ou sinais específicos de TDM. Em caso de conflito entre esta política global e a página específica de um serviço, prevalece a página específica para aquele serviço; esta política complementa o que ela não tratar. É o caso do site principal, cuja <a href="https://centralmacatuba.qzz.io/politica-do-tdm">Política do TDM específica</a> prevalece no site e referencia esta global.</div>
+
+<h2>Reserva de direitos</h2>
+<p><strong>A Central Macatuba reserva os direitos aplicáveis à mineração automatizada de textos e dados</strong> sobre os conteúdos e materiais sobre os quais detenha os direitos ou esteja autorizada a definir as condições de uso. TDM inclui técnicas automatizadas que analisam grandes conjuntos de textos, imagens, dados ou outros materiais para extrair padrões, informações ou relações, inclusive para desenvolver, treinar, avaliar ou aprimorar sistemas de inteligência artificial e modelos de aprendizado de máquina.</p>
+<p>Na medida permitida pela legislação aplicável, o acesso público a uma página, arquivo ou resposta de serviço não deve ser interpretado, por si só, como autorização para coletar e reutilizar seu conteúdo em atividades de TDM, incluindo treinamento de modelos de IA. Salvo autorização expressa, licença aplicável ou outra base legal válida, esta política não concede licença adicional para TDM sobre materiais protegidos. Ela não pretende afastar exceções, limitações ou direitos que a legislação aplicável assegure, e materiais de terceiros permanecem sujeitos às respectivas licenças e direitos.</p>
+
+<h2>Como a reserva é sinalizada</h2>
+<p>A reserva é comunicada por sinais legíveis por máquina, publicados por cada serviço quando aplicável:</p>
+<ul>
+<li><code>/.well-known/tdmrep.json</code> — declaração no protocolo TDM Reservation Protocol (TDMRep), com <code>tdm-reservation: 1</code> e <code>tdm-policy</code> apontando para esta política global ou para a página específica do serviço;</li>
+<li><code>Content-Signal: ai-train=no, search=yes, ai-input=yes</code> no <code>robots.txt</code> — treinamento de IA não autorizado; indexação por buscadores e uso como entrada em respostas de IA, nos termos daquele sinal, permitidos.</li>
+</ul>
+<p>Os sinais comunicam a preferência e a reserva declarada; não são mecanismo de autenticação, não bloqueiam tecnicamente robôs e não garantem que todos os operadores automatizados os respeitem. Regras de acesso de cada serviço, limites de requisições e termos específicos continuam valendo.</p>
+
+<h2>Canais automatizados oferecidos</h2>
+<p>A reserva de TDM não é proibição geral de acesso automatizado. A Central Macatuba oferece canais para consulta automatizada de informações públicas, nos termos de cada serviço: a API pública, o servidor MCP, as ferramentas WebMCP das páginas, os arquivos <code>llms.txt</code> e os catálogos <code>/.well-known/ai-catalog.json</code>. Usar esses canais para consultar e responder não autoriza, por si só, coletar o conteúdo para treinamento de modelos ou outra mineração reservada por esta política.</p>
+<p>Serviços de autenticação, administração e infraestrutura, e áreas que exigem login, não são conteúdo público para mineração: o acesso automatizado a eles segue os termos e limites do respectivo serviço.</p>
+
+<h2>Pedidos de autorização</h2>
+<p>Solicitações de autorização específica de TDM devem identificar o serviço e o conteúdo pretendidos, a finalidade, os tipos de material, a escala da coleta e o uso planejado dos resultados. Envie para <a href="mailto:privacidade@centralmacatuba.qzz.io">privacidade@centralmacatuba.qzz.io</a>, sem dados pessoais desnecessários. A publicação desta política não significa autorização concedida; qualquer permissão só vale confirmada expressamente por canal oficial do projeto.</p>
+
+<h2>Atualizações</h2>
+<p>Esta política pode ser atualizada para refletir mudanças nos serviços, nos sinais técnicos ou na legislação. A versão vigente é a publicada nesta página, com registro no <a href="/historico">histórico de versões</a>. Em divergência, a legislação aplicável prevalece.</p>
+
+<h2>Documentos relacionados</h2>
+<ul>
+<li><a href="/politica-de-privacidade">Política de privacidade global</a></li>
+<li><a href="/termos-de-uso">Termos de uso globais</a></li>
+<li><a href="/aviso-legal">Aviso legal global</a></li>
+<li><a href="/historico">Histórico de versões</a></li>
+</ul>
+
+</main>
+
+<footer>Central Macatuba é um projeto independente, sem vínculo com a Prefeitura Municipal de Macatuba e sem caráter de canal oficial da administração pública. Contato: <a href="mailto:privacidade@centralmacatuba.qzz.io">privacidade@centralmacatuba.qzz.io</a>. Em emergência, ligue <strong>190</strong> (Polícia), <strong>193</strong> (Bombeiros) ou <strong>192</strong> (SAMU).</footer>
+</body>
+</html>
